@@ -56,6 +56,7 @@ cc_library {
     ],
     visibility: [
         ":__subpackages__",
+        "//frameworks/native/libs/zygotebundle",
         "//external/dng_sdk:__subpackages__",
     ],
     sdk_version: "current",
