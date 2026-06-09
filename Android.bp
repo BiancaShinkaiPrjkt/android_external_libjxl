@@ -479,3 +479,26 @@ filegroup {
         "lib/threads/thread_parallel_runner_internal.cc",
     ],
 }
+
+cc_fuzz {
+    name: "libjxl_dec_fuzzer",
+    host_supported: true,
+    srcs: [
+        "tools/djxl_fuzzer.cc",
+        "tools/tracking_memory_manager.cc",
+    ],
+    static_libs: [
+        "libjxl",
+    ],
+    fuzz_config: {
+        vector: "remote",
+        service_privilege: "privileged",
+        users: "multi_user",
+        fuzzed_code_usage: "shipped",
+        cc: [
+            "android-media-security@google.com",
+            "skia-android-triage@google.com",
+        ],
+        componentid: 190325,
+    },
+}
