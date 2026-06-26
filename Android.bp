@@ -51,7 +51,7 @@ cc_library {
             "libbrotli",
         ],
     },
-    whole_static_libs: [
+    static_libs: [
         "libskia_skcms",
     ],
     visibility: [
