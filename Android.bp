@@ -17,6 +17,7 @@ license {
 cc_library {
     name: "libjxl",
     host_supported: true,
+    version_script: "libjxl.map.txt",
     cflags: [
         "-DJPEGXL_ENABLE_SKCMS=1",
     ],
